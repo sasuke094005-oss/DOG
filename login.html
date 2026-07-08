@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <nav class="navbar"><div class="container nav-inner"><a class="brand" href="index.html"><span class="brand-mark">OB</span><span data-site-name>Online Book Reading System</span></a><div class="nav-links"><a href="register.html">Register</a><a href="index.html">Home</a></div></div></nav>
+  <main class="auth-shell container">
+    <section class="card auth-card">
+      <p class="eyebrow">Welcome back</p>
+      <h1>Login</h1>
+      <form data-login-form>
+        <div class="field"><label>Email</label><input name="email" type="email" value="reader@example.com" required></div>
+        <div class="field"><label>Password</label><input name="password" type="password" value="password123" required minlength="6"></div>
+        <button class="btn primary" type="submit">Login</button>
+      </form>
+      <hr>
+      <form data-forgot-form>
+        <div class="field"><label>Forgot Password</label><input name="reset_email" type="email" placeholder="Enter your email"></div>
+        <button class="btn" type="submit">Send Reset Link</button>
+      </form>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>

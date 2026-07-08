@@ -1,0 +1,21 @@
+@media (min-width: 1440px) {
+  :root {
+    --max: 1280px;
+  }
+}
+
+@media (max-width: 390px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  .card,
+  .spotlight,
+  .cover-stack {
+    padding: 14px;
+  }
+
+  .book-cover {
+    min-height: 220px;
+  }
+}

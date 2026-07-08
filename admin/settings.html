@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Settings</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/admin.css"><link rel="stylesheet" href="../css/responsive.css"></head>
+<body data-admin-page="settings">
+  <div class="admin-shell"><aside class="sidebar"><a class="brand" href="dashboard.html"><span class="brand-mark">OB</span><span data-site-name>Online Book Reading System</span></a><div class="side-links"><a href="dashboard.html">Dashboard</a><a href="users.html">Users</a><a href="books.html">Books</a><a href="categories.html">Categories</a><a href="purchases.html">Purchases</a><a href="messages.html">Messages</a><a class="active" href="settings.html">Settings</a><button data-logout="login.html">Logout</button></div></aside>
+    <main class="admin-main"><header class="admin-topbar"><button class="btn admin-menu" data-admin-menu>Menu</button><h2>Settings</h2></header><div class="admin-content split"><section class="card"><h2>Website Settings</h2><form data-settings-form><div class="field"><label>Website Name</label><input name="siteName" required></div><div class="field"><label>Upload Logo</label><input type="file" data-preview-file="#logo-preview" accept="image/*"><span id="logo-preview" class="book-meta">No file selected</span></div><div class="field"><label>Theme</label><select name="theme"><option value="dark">Dark</option><option value="light">Light</option></select></div><div class="field"><label>Homepage Banner</label><textarea name="banner" required></textarea></div><div class="actions"><button class="btn primary" type="submit">Save Settings</button><button class="btn danger" type="button" data-reset-demo>Reset Demo Data</button></div></form></section><section class="card"><h2>Preview</h2><p class="eyebrow">Current website name</p><h1 data-site-name>Online Book Reading System</h1><p data-banner-text></p></section></div></main>
+  </div>
+  <script src="../js/app.js"></script><script src="../js/books.js"></script><script src="../js/admin.js"></script>
+</body>
+</html>

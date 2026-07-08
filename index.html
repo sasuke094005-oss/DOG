@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Book Reading System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">OB</span><span data-site-name>Online Book Reading System</span></a>
+      <button class="btn menu-toggle" data-menu-toggle="#nav-links">Menu</button>
+      <div class="nav-links" id="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="library.html">My Library</a>
+        <a href="profile.html">Profile</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin/login.html">Admin</a>
+        <button data-toggle-theme>Theme</button>
+        <button data-logout="login.html">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Digital library and bookstore</p>
+          <h1>Online Book Reading System</h1>
+          <p data-banner-text>Read, buy, and manage digital books in one focused workspace.</p>
+          <div class="toolbar">
+            <input type="search" data-home-search placeholder="Search by book, author, or category">
+            <a class="btn primary" href="books.html">Browse Books</a>
+            <a class="btn" href="library.html">Continue Reading</a>
+          </div>
+        </div>
+        <div class="hero-shelf">
+          <div class="cover-stack">
+            <div class="cover-art cover-blue"><span>Programming</span><strong>JavaScript Mastery</strong><span>Nora Vale</span></div>
+            <div class="cover-art cover-green"><span>Business</span><strong>Product Thinking</strong><span>Maya Chen</span></div>
+          </div>
+          <div class="spotlight">
+            <div>
+              <p class="eyebrow">Featured Reader</p>
+              <h2>Buy once, read anywhere</h2>
+              <p>Search live, open book details, purchase in the demo flow, and continue from your library.</p>
+            </div>
+            <div class="actions">
+              <span class="status success">LocalStorage MVP</span>
+              <span class="status">Responsive UI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><p class="eyebrow">Featured</p><h2>Featured Books</h2></div><a class="btn" href="books.html">View All</a></div>
+        <div class="grid book-grid" data-featured-books></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><p class="eyebrow">Fresh shelves</p><h2>Latest Books</h2></div></div>
+        <div class="grid book-grid" data-latest-books></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><p class="eyebrow">Explore</p><h2>Categories</h2></div></div>
+        <div class="grid category-grid" data-categories></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container">Online Book Reading System MVP</div></footer>
+  <script src="js/app.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>
